@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Odin Recipes | Odin Recipes</title>
+</head>
+<body>
+  <header>
+    <h1>Odin Recipes</h1>
+    <nav aria-label="Main">
+      <a href="index.html">Home</a>
+    </nav>
+  </header>
+  <main>
+    <section>
+      <h2>Recipes</h2>
+      <p>Three Filipino favorites you can cook at home.</p>
+      <ul>
+        <li><a href="recipes/adobo.html">Chicken Adobo</a></li>
+        <li><a href="recipes/sinigang.html">Pork Sinigang</a></li>
+        <li><a href="recipes/leche-flan.html">Leche Flan</a></li>
+      </ul>
+    </section>
+    <section>
+      <h2>Cooking video</h2>
+      <video controls width="400">
+        <source src="media/cooking.mp4" type="video/mp4">
+        Your browser does not support video.
+      </video>
+      <p>Video description: write one or two sentences about what your clip shows.</p>
+    </section>
+    <section>
+      <h2>Feedback</h2>
+      <p>This is a demo form. Feedback is not saved.</p>
+      <form action="index.html" method="get">
+        <p><label for="name">Name</label><br>
+          <input type="text" id="name" name="name" autocomplete="name" required></p>
+        <p><label for="email">Email</label><br>
+          <input type="email" id="email" name="email" autocomplete="email" required></p>
+        <p><label for="recipe">Favorite recipe</label><br>
+          <select id="recipe" name="recipe">
+            <option>Chicken Adobo</option>
+            <option>Pork Sinigang</option>
+            <option>Leche Flan</option>
+          </select></p>
+        <p><label for="message">Comments</label><br>
+          <textarea id="message" name="message" rows="4" required></textarea></p>
+        <button type="submit">Send feedback</button>
+      </form>
+    </section>
+  </main>
+  <footer><p>Made by Sajedh Boy H. Ocson for ITE 10.</p></footer>
+</body>
+</html>
